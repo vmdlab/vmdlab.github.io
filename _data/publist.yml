@@ -1,30 +1,30 @@
-- title: 'Do VLMs Share Safety Neurons Across Modalities?'
+- title: Do VLMs Share Safety Neurons Across Modalities?
   image: ''
   description: ''
-  authors: <B>Duc Minh Vo</B>, et al.
+  authors: Jiaxuan Li, Jiahao Zhang, <B>Duc Minh Vo</B>, Huy H. Nguyen, Pride Kavumba, Koki Wataoka
   link:
-    url: ''
-    display: Preprint 2026
+    url: https://aclanthology.org/2026.emnlp-main.471/
+    display: EMNLP
   highlight: 0
-  news2: ''
+  news2: https://jiaxuan-li.github.io/vlm-safety-neuron/
 - title: 'The Guardrail Trinity: Procedural Safety Schemas, Reasoning Chain Decomposition, and Dual-Mode Inference for LLM Guardrails'
   image: ''
   description: ''
-  authors: <B>Duc Minh Vo</B>, et al.
+  authors: Huy H. Nguyen, Pride Kavumba, Jiaxuan Li, <B>Duc Minh Vo</B>, Koki Wataoka
   link:
-    url: ''
-    display: Preprint 2026
+    url: https://aclanthology.org/2026.aacl-short.48/
+    display: AACL 2026
   highlight: 0
   news2: ''
 - title: 'SafeGrad: A Severity-Graded Benchmark for Safety Evaluation, Defense, and Attack of Text-to-Image Models'
   image: ''
   description: ''
-  authors: <B>Duc Minh Vo</B>, et al.
+  authors: <B>Duc Minh Vo</B>,  Jiaxuan Li, Huy H. Nguyen, Pride Kavumba, Koki Wataoka
   link:
-    url: ''
-    display: Preprint 2026
+    url: https://arxiv.org/abs/2612.11292
+    display: WACV 2027
   highlight: 0
-  news2: ''
+  news2: https://vmdlab.github.io/safegrad/
 - title: 'J-Shuwa: A Large-Scale Web-Collected Japanese Sign Language-Japanese Parallel Corpus'
   image: ''
   description: ''
