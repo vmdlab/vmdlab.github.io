@@ -1,9 +1,9 @@
-- date: Aug 2026
-  headline: "Received Best demo award, MIRU 2026\r\n"
 - date: Oct 2026
   headline: 1 paper submitted to  WACV 2027
 - date: Sep 2026
   headline: 1 paper accepted to AACL 2026
+- date: Aug 2026
+  headline: "Received Best demo award, MIRU 2026\r\n"
 - date: Aug 2026
   headline: "1 paper accepted to EMNLP 2026 (Main)\r\n"
 - date: Jun 2026
@@ -24,36 +24,35 @@
   headline: Move to SB Intuitions.
 - date: Sep 2024
   headline: |
-    1 paper accepted to NeurIPS 2024.
+    |
+        1 paper accepted to NeurIPS 2024.
 - date: August 2024
   headline: |
-    Attending ACL 2024 in Bangkok, Thailand.
-
-    Attending MIRU 2024 in Kumamoto, Japan.
+    |
+        Attending ACL 2024 in Bangkok, Thailand.
+        Attending MIRU 2024 in Kumamoto, Japan.
 - date: July 2024
   headline: |
-    1 paper accepted to ECCV 2024.
-
-    We will organize a workshop "Large Vision – Language Model Learning and Applications" at ACCV 2024.
+    |
+        1 paper accepted to ECCV 2024.
+        We will organize a workshop "Large Vision – Language Model Learning and Applications" at ACCV 2024.
 - date: June 2024
   headline: |
-    Attending CVPR 2024 in Seattle, US.
-
-    Award: First Workshop on Test-Time Adaptation: Model, Adapt Thyself! (MAT), Community Track, CVPR 2024.
-
-    2 CVPR workshop paper, 1 main conference paper.
+    |
+        Attending CVPR 2024 in Seattle, US.
+        Award: First Workshop on Test-Time Adaptation: Model, Adapt Thyself! (MAT), Community Track, CVPR 2024.
+        2 CVPR workshop paper, 1 main conference paper.
 - date: Mar 2024
   headline: |
-    Award: 委員特別賞. 言語処理学会第30回年次大会(NLP2024).
-
-    1 paper accepted to 2024 IEEE CVPR workshop on fair, data-efficient, and trusted computer vision.
+    |
+        Award: 委員特別賞. 言語処理学会第30回年次大会(NLP2024).
+        1 paper accepted to 2024 IEEE CVPR workshop on fair, data-efficient, and trusted computer vision.
 - date: Feb 2024
   headline: |
-    1 paper accepted to CVPR 2024.
-
-    JSPS Grant-in-Aid for Early-Career Scientists  (KAKENHI) FY 2024 - 2025.
-
-    The National Institute of Informatics (Japan) collaborative research fund FY 2024. 
+    |
+        1 paper accepted to CVPR 2024.
+        JSPS Grant-in-Aid for Early-Career Scientists  (KAKENHI) FY 2024 - 2025.
+        The National Institute of Informatics (Japan) collaborative research fund FY 2024.
 - date: Jan 2024
   headline: Attending WACV 2024 in Hawaii, US.
 - date: Dec 2023
@@ -62,48 +61,43 @@
   headline: 3 papers submitted to CVPR 2024.
 - date: Oct 2023
   headline: |
-    A commentary paper accepted for publication in 日本画像学会誌 (Journal of the Imaging Society of Japan): Anticipation Captioning with Commonsense Knowledge.
-
-    3 papers accepted to WACV 2024:
-    + Soft Curriculum for Learning Conditional GANs with Noisy-Labeled and Uncurated Unlabeled Data
-    + Revisiting Latent Space of GAN Inversion for Robust Real Image Editing
-    + Label Augmentation as Inter-class Data Augmentation for Conditional Image Synthesis with Imbalanced Data
-
-    Attending ICCV 2023 in Paris, France.
+    |
+        A commentary paper accepted for publication in 日本画像学会誌 (Journal of the Imaging Society of Japan): Anticipation Captioning with Commonsense Knowledge.
+        3 papers accepted to WACV 2024:
+        + Soft Curriculum for Learning Conditional GANs with Noisy-Labeled and Uncurated Unlabeled Data
+        + Revisiting Latent Space of GAN Inversion for Robust Real Image Editing
+        + Label Augmentation as Inter-class Data Augmentation for Conditional Image Synthesis with Imbalanced Data
+        Attending ICCV 2023 in Paris, France.
 - date: Sep 2023
   headline: |
-    3 papers submitted to WACV 2024.
-
-    WACV 2024 reviewer.
+    |
+        3 papers submitted to WACV 2024.
+        WACV 2024 reviewer.
 - date: Aug 2023
   headline: We have launched a new website. Thanks Dao Hoang Anh.
 - date: Jul 2023
   headline: |
-    1 paper accepted at ICCV 2023: Partition-and-Debias: Agnostic Biases Mitigation via A Mixture of Biases-Specific Experts. 
-
-    Attending MIRU 2023 in Hamamatsu, Japan.
+    |
+        1 paper accepted at ICCV 2023: Partition-and-Debias: Agnostic Biases Mitigation via A Mixture of Biases-Specific Experts.
+        Attending MIRU 2023 in Hamamatsu, Japan.
 - date: Jun 2023
   headline: |
-    I got funding from the National Institute of Informatics (Japan) for collaborative research from 2023/7–2024/3.
-
-    Invited talk AIST: Beyond simply describing what we see.
-
-    Presenting at CVPR 2023.
-
-    Presenting at the First International Workshop on Embodied Semiotics.
-
-    Attending JSAI 2023 in Kumamoto, Japan.
+    |
+        I got funding from the National Institute of Informatics (Japan) for collaborative research from 2023/7–2024/3.
+        Invited talk AIST: Beyond simply describing what we see.
+        Presenting at CVPR 2023.
+        Presenting at the First International Workshop on Embodied Semiotics.
+        Attending JSAI 2023 in Kumamoto, Japan.
 - date: May 2023
   headline: '1 paper accepted at AI4CC workshop (CVPR 2023): Balancing Reconstruction and Editing Quality of GAN Inversion for Real Image Editing with StyleGAN Prior Latent Space.'
 - date: Apr 2023
   headline: I have been promoted to Project Assistant Professor at Nakayama Lab, The University of Tokyo.
 - date: Mar 2023
   headline: |
-    1 paper accepted at CVPR 2023: A-CAP: Anticipation Captioning with Commonsense Knowledge. 
-
-    ICCV 2023 reviewer.
-
-    3 papers submitted to ICCV 2023.
+    |
+        1 paper accepted at CVPR 2023: A-CAP: Anticipation Captioning with Commonsense Knowledge.
+        ICCV 2023 reviewer.
+        3 papers submitted to ICCV 2023.
 - date: 24. Dec 2022
   headline: Welcome Dao —  our lab is officially starting!
 - date: Dec 2022
@@ -112,86 +106,75 @@
   headline: 4 CVPR papers submitted.
 - date: Oct 2022
   headline: |
-    1 paper accepted at WACV 2023: Indirect Adversarial Losses via an Intermediate Distribution for Training GANs.
-
-    1 oral paper accepted at EMNLP 2022: StoryER: Automatic Story Evaluation via Ranking, Rating and Reasoning.
+    |
+        1 paper accepted at WACV 2023: Indirect Adversarial Losses via an Intermediate Distribution for Training GANs.
+        1 oral paper accepted at EMNLP 2022: StoryER: Automatic Story Evaluation via Ranking, Rating and Reasoning.
 - date: July-Sep 2022
   headline: |
-    1 BMVC, 1 ACCV, 1 WACV, 1 EMNLP papers submitted.
-
-    ACCV 2022, WACV 2023, AAAI 2023 reviewer.
-
-    1 paper accepted to IEEE Access: Stochastically Flipping Labels of Discriminator’s Outputs for Training Generative Adversarial Networks".
+    |
+        1 BMVC, 1 ACCV, 1 WACV, 1 EMNLP papers submitted.
+        ACCV 2022, WACV 2023, AAAI 2023 reviewer.
+        1 paper accepted to IEEE Access: Stochastically Flipping Labels of Discriminator’s Outputs for Training Generative Adversarial Networks".
 - date: Jun 2022
   headline: |
-    Attending CVPR 2022 (New Orleans).
-
-    Invited talk (AIST).
+    |
+        Attending CVPR 2022 (New Orleans).
+        Invited talk (AIST).
 - date: Mar 2022
   headline: |
-    JSPS Grant-in-Aid for Early-Career Scientists  (KAKENHI).
-
-    2 papers accepted at CVPR 2022
-      - NOC-REK: Novel Object Captioning with Retrieved Vocabulary from External Knowledge
-      - OSSGAN: Open-Set Semi-Supervised Image Generation
-
-    1 paper accepted to Machine Vision and Applications (MVAP): Paired-D++ GAN for Image Manipulation with Text.
-
-    2 ECCV papers submitted.
-
-    ECCV 2022 reviewer.
+    |
+        JSPS Grant-in-Aid for Early-Career Scientists  (KAKENHI).
+        2 papers accepted at CVPR 2022
+          - NOC-REK: Novel Object Captioning with Retrieved Vocabulary from External Knowledge
+          - OSSGAN: Open-Set Semi-Supervised Image Generation
+        1 paper accepted to Machine Vision and Applications (MVAP): Paired-D++ GAN for Image Manipulation with Text.
+        2 ECCV papers submitted.
+        ECCV 2022 reviewer.
 - date: Jan 2022
   headline: |
-    Attending WACV 2022 (Hawaii).
-
-    1 IJCAI paper submitted.
-
-    ICPR 2022 reviewer.
+    |
+        Attending WACV 2022 (Hawaii).
+        1 IJCAI paper submitted.
+        ICPR 2022 reviewer.
 - date: Oct-Dec 2021
   headline: |
-    1 paper accepted at WACV 2022, "PPCD-GAN: Progressive Pruning and Class-Aware Distillation for Large-Scale Conditional GANs Compression".
-
-    3 CVPR papers submitted.
-
-    1 NAACL paper submitted.
-
-    CVPR 2022 reviewer.
+    |
+        1 paper accepted at WACV 2022, "PPCD-GAN: Progressive Pruning and Class-Aware Distillation for Large-Scale Conditional GANs Compression".
+        3 CVPR papers submitted.
+        1 NAACL paper submitted.
+        CVPR 2022 reviewer.
 - date: Jul-Sep 2021
   headline: |
-    1 BMVC paper submitted.
-
-    2 WACV papers submitted.
-
-    2 AAAI papers submitted.
-
-    BMVC 2021 external reviewer, NeurIPS 2021 emergency reviewer (Datasets and Benchmarks Track ), WACV 2022 reviewer.
+    |
+        1 BMVC paper submitted.
+        2 WACV papers submitted.
+        2 AAAI papers submitted.
+        BMVC 2021 external reviewer, NeurIPS 2021 emergency reviewer (Datasets and Benchmarks Track ), WACV 2022 reviewer.
 - date: Jun 2021
   headline: 1 paper accepted at MVA (oral), "Saliency-based Subject Selection for Diverse Image Captioning.
 - date: Mar 2021
   headline: |
-    ICCV 2021 reviewer.
-
-    1 MVA (conference) paper submitted.
-
-    2 ICCV papers submitted.
-
-    1 ICMR paper submitted.
+    |
+        ICCV 2021 reviewer.
+        1 MVA (conference) paper submitted.
+        2 ICCV papers submitted.
+        1 ICMR paper submitted.
 - date: Dec 2020
   headline: CVPR 2021 reviewer
 - date: Nov 2020
   headline: |
-    CVIU paper submitted.
-
-    1 CVPR 2021 paper submitted.
+    |
+        CVIU paper submitted.
+        1 CVPR 2021 paper submitted.
 - date: Oct 2020
   headline: work as a postdoctoral researcher at Nakayama's lab, The University of Tokyo.
 - date: Sep 2020
   headline: graduated from SOKENDAI and NII.
 - date: Jul 2020
   headline: |
-    Ph.D. thesis defense, "Learning-based Image Synthesis by Utilizing Disentangled Feature Representations".
-
-    1 paper accepted at ECCV 2020, "Visual-Relation Conscious Image Generation from Structured-Text". 
+    |
+        Ph.D. thesis defense, "Learning-based Image Synthesis by Utilizing Disentangled Feature Representations".
+        1 paper accepted at ECCV 2020, "Visual-Relation Conscious Image Generation from Structured-Text".
 - date: Jun 2020
   headline: 1 paper accepted at ICPR 2020, "Stylized-Colorization for Line-Arts".
 - date: May 2020
@@ -200,14 +183,14 @@
   headline: 1 ICPR 2020 paper submitted.
 - date: Mar 2020
   headline: |
-    ECCV 2020 reviewer.
-
-    1 ECCV 2020 paper submitted.
+    |
+        ECCV 2020 reviewer.
+        1 ECCV 2020 paper submitted.
 - date: Nov 2019
   headline: |
-    1 CVPR 2020 paper submitted.
-
-    1 pre-print paper submitted (Two-Stream FCNs to Balance Content and Style for Style Transfer).
+    |
+        1 CVPR 2020 paper submitted.
+        1 pre-print paper submitted (Two-Stream FCNs to Balance Content and Style for Style Transfer).
 - date: Aug 2019
   headline: 1 pre-print paper submitted (Visual-Relation Conscious Image Generation from Structured-Text).
 - date: Jul-Sep 2019
@@ -216,9 +199,9 @@
   headline: 1 MVA submitted.
 - date: Apr 2019
   headline: |
-    Released code for our paper "Paired-D GAN for Semantic Image Synthesis" (ACCV 2018) [project page].
-
-    Released code for our paper [[project page](https://github.com/vominhduc/2Stream-Style-Transfer), updating...].
+    |
+        Released code for our paper "Paired-D GAN for Semantic Image Synthesis" (ACCV 2018) [project page].
+        Released code for our paper [[project page](https://github.com/vominhduc/2Stream-Style-Transfer), updating...].
 - date: Mar 2019
   headline: 1 ICCV 2019 paper submitted.
 - date: Nov 2018
