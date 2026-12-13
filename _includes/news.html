@@ -5,15 +5,10 @@
   </div>
   <div class="news-list">
     {% for article in site.data.news limit:6 %}
-      {% assign headlines = article.headline | split: '\n' %}
-      {% for line in headlines %}
-        {% if line.strip != '' %}
-        <div class="news-item">
-          <span class="news-date"><b>{{ article.date }}</b></span>
-          <div class="news-headline">{{ line | markdownify }}</div>
-        </div>
-        {% endif %}
-      {% endfor %}
+    <div class="news-item">
+      <span class="news-date"><b>{{ article.date }}</b></span>
+      <div class="news-headline">{{ article.headline | markdownify }}</div>
+    </div>
     {% endfor %}
   </div>
   <a href="{{ site.url }}{{ site.baseurl }}/allnews.html" class="news-more-link">View all news →</a>
