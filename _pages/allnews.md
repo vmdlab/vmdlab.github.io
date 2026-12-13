@@ -9,6 +9,11 @@ permalink: /allnews.html
 # News
 
 {% for article in site.data.news %}
+  {% assign headlines = article.headline | split: '\n' %}
+  {% for line in headlines %}
+    {% if line.strip != '' %}
 <b>{{ article.date }}</b> <br>
-{{ article.headline | markdownify}} <br>
-{% endfor %} 
+{{ line | markdownify}} <br>
+    {% endif %}
+  {% endfor %}
+{% endfor %}
